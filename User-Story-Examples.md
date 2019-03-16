@@ -11,6 +11,7 @@ Austin is a technical writer who also freelances on the side. He has taken on a 
 ### Key features and needs
 - Hot-keys for easy and fast formatting
 - Split screen to preview markdown and live preview in real time
+- Option to import markdown to a word processor and retain formatting
 
 
 ## Julie, marching band director 
