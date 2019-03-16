@@ -43,13 +43,14 @@ An app accessible on both mobile devices and desktop computers that can be used 
 - Note the ways in which relief is attempted - OTC pain relievers, ice/heat, physical therapy. Options should be saved to select again later
 
 
-## Kayleigh, 
+## Kayleigh, college graduate
 ![](https://images.unsplash.com/photo-1522125670776-3c7abb882bc2?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=1500&q=80)
 
 ### Persona
+After graduating from college, Kayleigh was greeted by a mountain of student debt. She wants to make an effort to track her spending and have an idea of her debt-free date but finds traditional budgeting apps too intense for what she is really interested in using it for. She forgets to manually enter cash or card transactions sometimes, but doesn't like the idea of connecting her bank or credit card accounts to a third-party app.
 
 ### Proposed feature
-A phone app that allows easy tracking of spending and budgeting without connecting to a funding source. The phone's camera can be used to snap receipts and add to the 
+A phone app that allows easy tracking of spending and budgeting without connecting to a funding source. The phone's camera can be used to snap receipts and add to the spending report. She'd like the option to set categories for each purchase, breaking receipts out further if needed, and receive push notification reminders if she's close to her limit in a particular category.
 
 ### Key features and needs
 - The app will use the device's camera to take snapshots of receipts
@@ -60,9 +61,15 @@ A phone app that allows easy tracking of spending and budgeting without connecti
 
 
 ## Daniel, an actor
+![](https://images.unsplash.com/photo-1486693128850-a77436e7ba3c?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=750&q=80)
 
 ### Persona
+Daniel is an actor preparing for an upcoming indie film. Since the budget is small, there will be no regular rehearsals up front - actors must prepare on their own. Because his daily schedule is different from that of his friends, it's difficult for him to find a rehearsal partner. 
 
 ### Proposed feature
+An app for desktop and mobile that will use a voiceover to read text from a script for his opposite in a scene, leaving time to deliver his lines. It should also have a record and share option, so scene partners can share readings in their own voice.
+
+### Key features and needs
 - The app will read back the opposing lines
 - Microphone and video enabled for playback review
+- Option for partnered scenes to be recorded and shared for remote, offline access
