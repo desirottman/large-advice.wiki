@@ -1,6 +1,7 @@
-# User Story
+# User Story Examples
 
-## Austin, markdown editor
+## Austin, tech writer and editor
+![](https://images.unsplash.com/1/type-away-numero-dos.jpg?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=500&q=60)
 
 ### Proposed Feature
 Improved markdown editor
@@ -14,7 +15,8 @@ Austin is a technical writer who also freelances on the side. He has taken on a 
 - Option to import markdown to a word processor and retain formatting
 
 
-## Julie, marching band director 
+### Julie, marching band director 
+![](https://images.unsplash.com/photo-1521742798197-c6d112b91cdd?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=750&q=80)
 
 ## Persona
 Julie is a middle and high school band director. Her high school marching band is interested in applying to some big name parades, but the applications require a website and video of a performance. 
@@ -24,3 +26,43 @@ Julie is a middle and high school band director. Her high school marching band i
 - Option to add photos and videos
 - Easy learning curve, maybe preset pages to import content into
 - Can share link to external sources
+
+
+## Maggie, devops engineer
+![](https://images.unsplash.com/photo-1464967358370-7386fa5f7a13?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=750&q=80)
+
+### Persona
+Maggie is a mid-thirties professional tech writer. For several years, she's dealt with pain related to a shoulder injury. She wants to track her pain and see if there might be some trends she can attribute the soreness to, and bring evidence to her doctor to see if he's able to extrapolate any trends. Her pain sometimes makes it difficult to hold or type on her mobile device, so the app should be accessible on both mobile and desktop.
+
+### Proposed Feature
+An app accessible on both mobile devices and desktop computers that can be used with keyboard and mouse input
+
+### Key features and needs
+- Easily track medical test results from multiple providers
+- Input, rate, and describe pain ratings and descriptions
+- Note the ways in which relief is attempted - OTC pain relievers, ice/heat, physical therapy. Options should be saved to select again later
+
+
+## Kayleigh, 
+![](https://images.unsplash.com/photo-1522125670776-3c7abb882bc2?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=1500&q=80)
+
+### Persona
+
+### Proposed feature
+A phone app that allows easy tracking of spending and budgeting without connecting to a funding source. The phone's camera can be used to snap receipts and add to the 
+
+### Key features and needs
+- The app will use the device's camera to take snapshots of receipts
+- Email transactions can be imported 
+- Pie charts and other graphs will break down daily, weekly, monthly, and annual spending into user-determined categories
+- Photos of purchased items, like a coffee or household item, will be detected
+- The app will calculate a debt-free date based on monthly spending
+
+
+## Daniel, an actor
+
+### Persona
+
+### Proposed feature
+- The app will read back the opposing lines
+- Microphone and video enabled for playback review
